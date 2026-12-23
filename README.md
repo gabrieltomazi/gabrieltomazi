@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=006eff&height=200&section=header&text=Gabriel%20Tomazi&fontSize=55&fontColor=fff&fontAlignY=38&desc=Desenvolvedor&descAlignY=58&descSize=18&descColor=000000%22"
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=006eff&height=200&section=header&text=Gabriel%20Tomazi&fontSize=55&fontColor=fff&fontAlignY=38&desc=Desenvolvedor&descAlignY=58&descSize=18&descColor=000000%22"/>
 </div>
   
 <br/>
@@ -13,10 +13,10 @@
 
 ## 💬 Sobre mim
 <div align= "left">
-  <p>
-    Sou desenvolvedor e atualmente estou na 5ª fase do curso de Engenharia de Software na SATC. <br/>
-    <!-- Apaixonado por transformar linhas de código em interfaces intuitivas, alta performance, e interfaces visualmente atraentes. -->
-    Estou aprofundando meus conhecimentos em linguagens com foco em Front-End, sempre buscando me manter atualizado com as tecnologias 
+  <p> Sou Gabriel Tomazi, desenvolvedor Full Stack e estudante da 5ª fase de Engenharia de Software na SATC.</p>
+  <p> Atuo no desenvolvimento e manutenção de sistemas web e aplicativos móveis, utilizando React Native, TypeScript, JavaScript, PHP e SQL. Também desenvolvo projetos com React, Next.js, Node.js e Prisma.</p>
+  <p> No dia a dia, utilizo Git e assistentes de IA para implementar funcionalidades, investigar problemas e revisar código, conferindo as entregas com testes e validação das regras de negócio.</p>
+  <p> Gosto de entender como as aplicações funcionam, da interface ao banco de dados, e transformar esse aprendizado em soluções práticas.
   </p>
 </div>
 
@@ -44,7 +44,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=fff)
 ![Express](https://img.shields.io/badge/Express-339933?style=for-the-badge&logo=express&logoColor=fff)
 
-<p><b>DataBase & ORM</b></p>
+<p><b>Banco de Dados e ORM</b></p>
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-334155?style=for-the-badge&logo=postgresql&logoColor=fff)
 ![Prisma](https://img.shields.io/badge/Prisma-334155?style=for-the-badge&logo=prisma&logoColor=fff)
